@@ -29,11 +29,11 @@
 ]}
 </script>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b0507;color:#f5ead9;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{width:100%;overflow-x:hidden}body{margin:0;background:#0b0507;color:#f5ead9;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
 a{color:#e8b64c}img{max-width:100%;display:block}
-.wrap{width:min(1120px,100% - 32px);margin:auto}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding-left:16px;padding-right:16px}
 header{position:sticky;top:0;z-index:10;background:rgba(11,5,7,.94);border-bottom:1px solid #4a1520;backdrop-filter:blur(8px)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
 .brand{font-weight:800;letter-spacing:.08em;color:#fff;text-decoration:none;font-size:15px}
 .nav nav{display:flex;gap:14px;font-size:14px}.nav nav a{color:#f5ead9;text-decoration:none}
 .hero{background:linear-gradient(180deg,rgba(11,5,7,.25),#0b0507),url("assets/banner.jpg") center/cover;padding:56px 0 40px;text-align:center}
@@ -45,7 +45,7 @@ h1{font-size:clamp(34px,10vw,72px);line-height:1.05;margin:0;color:#fff;letter-s
 .btn{display:inline-block;padding:12px 20px;border-radius:999px;background:#7a1226;color:#fff;text-decoration:none;font-weight:700;border:1px solid #a51f3a}
 .btn.gold{background:#e8b64c;color:#231203;border-color:#e8b64c}.btn.ghost{background:transparent;color:#f5ead9;border-color:#8a6a35}
 section{padding:48px 0}h2{font-size:clamp(26px,7vw,40px);margin:0 0 8px;color:#fff}
-.sub{color:#cdb99f;margin-top:0}.grid{display:grid;gap:22px}
+.sub{color:#cdb99f;margin-top:0}.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
 .card{background:#180a0e;border:1px solid #4a1520;border-radius:18px;padding:20px}
 .songcover{border-radius:16px;aspect-ratio:1;object-fit:cover;width:100%}
 .meta{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;margin:16px 0}.meta dt{color:#cdb99f;font-size:13px}.meta dd{margin:0;font-weight:650}
@@ -75,7 +75,7 @@ footer .addr{font-size:12px;color:#9d8a72}
 <p class="eyebrow">Latest Release</p><h2>Mohabbat Bhi Tujhi Se</h2>
 <p class="sub">A Hindi heartbreak song — nafrat bhi tujhi se, mohabbat bhi tujhi se. Released 26 December 2026. Now live on Spotify, Anghami, Meta and SoundCloud; Deezer delivered, Apple Music and Amazon waiting.</p>
 <div class="grid two">
-<div><img class="songcover" src="assets/mohabbat-cover.jpg" width="1200" height="1200" alt="Mohabbat Bhi Tujhi Se song cover art by MAMUN HOSSEN LIMON" loading="lazy">
+<div><img class="songcover" src="https://i.ytimg.com/vi/Cn4-ydRFLYA/maxresdefault.jpg" width="1280" height="720" style="aspect-ratio:16/9" alt="Mohabbat Bhi Tujhi Se song cover art by MAMUN HOSSEN LIMON" loading="lazy">
 <dl class="meta"><div><dt>Artist</dt><dd>MAMUN HOSSEN LIMON</dd></div><div><dt>Release date</dt><dd>26 December 2026</dd></div><div><dt>Language</dt><dd>Hindi</dd></div><div><dt>Genre</dt><dd>Hindi sad song</dd></div></dl></div>
 <div>
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Cn4-ydRFLYA" title="Mohabbat Bhi Tujhi Se official animated video by MAMUN HOSSEN LIMON" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
